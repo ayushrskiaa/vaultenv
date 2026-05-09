@@ -1,0 +1,7 @@
+node_modules/
+.env
+*.local
+
+# Never commit the vault — it lives in ~/.secure-vault/ on each machine
+.secure-vault/
+.claude

@@ -1,0 +1,39 @@
+{
+  "name": "vaultenv",
+  "version": "1.0.0",
+  "description": "Local encrypted secrets vault — protect API keys and credentials from agents, logs, and accidental exposure",
+  "main": "src/index.js",
+  "bin": {
+    "vault": "./bin/vault.js"
+  },
+  "scripts": {
+    "test": "mocha --experimental-specifier-resolution=node tests/*.test.js",
+    "test:crypto": "mocha --experimental-specifier-resolution=node tests/crypto.test.js",
+    "test:vault": "mocha --experimental-specifier-resolution=node tests/vault.test.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^11.1.0",
+    "inquirer": "^9.2.23",
+    "keytar": "^7.9.0"
+  },
+  "devDependencies": {
+    "mocha": "^10.8.2",
+    "sinon": "^18.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": [
+    "secrets",
+    "vault",
+    "security",
+    "local",
+    "cli",
+    "developer-tools",
+    "env",
+    "credentials"
+  ],
+  "license": "MIT",
+  "type": "module"
+}

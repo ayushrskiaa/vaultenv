@@ -1,0 +1,14 @@
+{
+  "STRIPE_API_KEY": {
+    "type": "api_key",
+    "description": "Get from Stripe Dashboard → Developers → API Keys"
+  },
+  "OPENAI_API_KEY": {
+    "type": "api_key",
+    "description": "Get from OpenAI Dashboard → API Keys"
+  },
+  "DB_PASSWORD": {
+    "type": "credential",
+    "description": "Get from your team password manager → Dev DB entry"
+  }
+}
